@@ -1,24 +1,28 @@
-import logo from './logo.svg';
 import './App.css';
+import React from 'react';
+import First from './component/first';
+import SkillSection from './component/skillsection';
+import ProjectSection from './component/projectSection';
+import ContactSection from './component/contactSection';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className=" bady portfolio-app position-relative overflow-hidden text-light">
+      <div className="background-orbs">
+        <div className="background-orb background-orb-top"></div>
+        <div className="background-orb background-orb-bottom"></div>
+      </div>
+
+      <main  className="container-xxl position-relative py-4 py-lg-5">
+        <First/>
+        <SkillSection/>
+        <ProjectSection/>
+      
+      </main>
+     <ContactSection/>
     </div>
+
   );
 }
 
